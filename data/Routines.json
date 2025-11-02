@@ -1,0 +1,188 @@
+{
+    "routines": [
+        {
+            "difficulty": 4,
+            "exercises": [
+                "Bench Press",
+                "Incline Dumbbell Press",
+                "Cable Fly",
+                "Dips",
+                "Skull Crusher",
+                "Overhead Tricep Extension",
+                "Tricep Pushdown",
+                "Push-Up"
+            ],
+            "name": "Chest & Triceps Power",
+            "timesUsed": 1,
+            "description": "Heavy pushing workout focusing on chest and triceps strength and hypertrophy."
+        },
+        {
+            "difficulty": 4,
+            "exercises": [
+                "Pull-Up",
+                "Deadlift",
+                "Dumbbell Row",
+                "Lat Pulldown",
+                "Face Pull",
+                "Bicep Curl",
+                "Hammer Curl",
+                "Zottman Curl"
+            ],
+            "name": "Back & Biceps Builder",
+            "timesUsed": 0,
+            "description": "Pull-focused routine designed to build a wide back and strong biceps."
+        },
+        {
+            "difficulty": 5,
+            "exercises": [
+                "Squat",
+                "Romanian Deadlift",
+                "Leg Press",
+                "Lunge",
+                "Calf Raise",
+                "Seated Calf Raise",
+                "Step-Up",
+                "Glute Bridge",
+                "Leg Curl"
+            ],
+            "name": "Leg Day Strength",
+            "timesUsed": 0,
+            "description": "Complete lower body workout hitting quads, hamstrings, glutes, and calves."
+        },
+        {
+            "difficulty": 3,
+            "exercises": [
+                "Shoulder Press",
+                "Arnold Press",
+                "Lateral Raise",
+                "Front Raise",
+                "Shrug",
+                "Face Pull",
+                "Overhead Tricep Extension",
+                "Incline Dumbbell Fly"
+            ],
+            "name": "Shoulder & Trap Attack",
+            "timesUsed": 0,
+            "description": "Workout to develop round shoulders and strong traps, mixing presses and raises."
+        },
+        {
+            "difficulty": 3,
+            "exercises": [
+                "Plank",
+                "Crunch",
+                "Russian Twist",
+                "Hanging Leg Raise",
+                "Sit-Up",
+                "Side Plank",
+                "Side Bend",
+                "Cable Kickback"
+            ],
+            "name": "Core & Abs Circuit",
+            "timesUsed": 0,
+            "description": "Circuit style routine targeting abs, obliques, and lower back stability."
+        },
+        {
+            "difficulty": 5,
+            "exercises": [
+                "Deadlift",
+                "Good Morning",
+                "Romanian Deadlift",
+                "Hyperextension",
+                "Pull-Over",
+                "Shrug",
+                "Hammer Curl"
+            ],
+            "name": "Posterior Chain Destroyer",
+            "timesUsed": 0,
+            "description": "Backside-focused session hitting hamstrings, glutes, lower back, and traps."
+        },
+        {
+            "difficulty": 4,
+            "exercises": [
+                "Incline Bench Press",
+                "Pull-Up",
+                "Shoulder Press",
+                "Barbell Row",
+                "Lateral Raise",
+                "Dumbbell Curl",
+                "Tricep Pushdown",
+                "Calf Raise"
+            ],
+            "name": "Full Body Push-Pull",
+            "timesUsed": 0,
+            "description": "Balanced push-pull workout combining compound lifts and accessory moves."
+        },
+        {
+            "difficulty": 4,
+            "exercises": [
+                "Lunge",
+                "Step-Up",
+                "Plank",
+                "Russian Twist",
+                "Arnold Press",
+                "Hanging Leg Raise",
+                "Face Pull",
+                "Incline Dumbbell Press"
+            ],
+            "name": "Athletic Conditioning",
+            "timesUsed": 0,
+            "description": "Functional mix of strength and stability for athletic performance."
+        },
+        {
+            "difficulty": 3,
+            "exercises": [
+                "Bicep Curl",
+                "Hammer Curl",
+                "Concentration Curl",
+                "Zottman Curl",
+                "Overhead Tricep Extension",
+                "Tricep Pushdown",
+                "Dips",
+                "Skull Crusher"
+            ],
+            "name": "Arm Pump Special",
+            "timesUsed": 0,
+            "description": "Isolation-focused routine to maximize arm size and definition."
+        },
+        {
+            "difficulty": 4,
+            "exercises": [
+                "Hip Thrust",
+                "Glute Bridge",
+                "Seated Leg Curl",
+                "Romanian Deadlift",
+                "Cable Kickback",
+                "Step-Up",
+                "Split Squat",
+                "Good Morning"
+            ],
+            "name": "Glutes & Hamstrings Focus",
+            "timesUsed": 0,
+            "description": "Lower body routine emphasizing glutes and hamstring strength and growth."
+        },
+        {
+            "difficulty": 5,
+            "exercises": [
+                "Cable Rear Delt Fly",
+                "Overhead Barbell Triceps Extension",
+                "Dumbbell Shrug",
+                "Standing Cable Chest Press",
+                "Standing Calf Raise with Dumbbell"
+            ],
+            "name": "TEST1",
+            "timesUsed": 2002,
+            "description": "TEST1"
+        },
+        {
+            "difficulty": 5,
+            "exercises": [
+                "Bench Press",
+                "Pull-Up",
+                "Shoulder Press"
+            ],
+            "name": "BEST1",
+            "timesUsed": 20,
+            "description": "BEST1"
+        }
+    ]
+}

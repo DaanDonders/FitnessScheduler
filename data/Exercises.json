@@ -1,0 +1,1010 @@
+{
+    "exercises": [
+        {
+            "name": "Bench Press",
+            "primary": "Pecs",
+            "secondary": [
+                "Triceps",
+                "Shoulders"
+            ],
+            "equipment": "Barbell",
+            "description": "Classic chest compound: press barbell from chest upward, builds strength in pecs with triceps and shoulders assisting."
+        },
+        {
+            "name": "Incline Dumbbell Press",
+            "primary": "Pecs",
+            "secondary": [
+                "Triceps",
+                "Shoulders"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Press dumbbells upward on an incline bench to target upper chest and shoulders."
+        },
+        {
+            "name": "Pull-Up",
+            "primary": "Lats",
+            "secondary": [
+                "Biceps",
+                "Traps"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Hang and pull chin above the bar, developing lats, arms, and upper back."
+        },
+        {
+            "name": "Dumbbell Row",
+            "primary": "Lats",
+            "secondary": [
+                "Biceps",
+                "Traps"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Row dumbbell to waist in bent-over stance for back thickness and arm engagement."
+        },
+        {
+            "name": "Shoulder Press",
+            "primary": "Shoulders",
+            "secondary": [
+                "Triceps",
+                "Pecs"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Press weights overhead to strengthen deltoids, triceps, and upper chest."
+        },
+        {
+            "name": "Lateral Raise",
+            "primary": "Shoulders",
+            "secondary": [
+                "Traps"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Raise dumbbells sideways to shoulder height for side delt isolation."
+        },
+        {
+            "name": "Bicep Curl",
+            "primary": "Biceps",
+            "secondary": [
+                "Forearms"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Curl dumbbells upward with controlled motion to isolate biceps."
+        },
+        {
+            "name": "Hammer Curl",
+            "primary": "Biceps",
+            "secondary": [
+                "Forearms"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Neutral grip curl emphasizing brachialis and forearm development."
+        },
+        {
+            "name": "Tricep Pushdown",
+            "primary": "Triceps",
+            "secondary": [
+                "Shoulders"
+            ],
+            "equipment": "Cable",
+            "description": "Extend arms downward using cable handle to target triceps."
+        },
+        {
+            "name": "Skull Crusher",
+            "primary": "Triceps",
+            "secondary": [
+                "Shoulders"
+            ],
+            "equipment": "Barbell",
+            "description": "Lower barbell toward forehead then extend, isolating triceps."
+        },
+        {
+            "name": "Plank",
+            "primary": "Abs",
+            "secondary": [
+                "Obliques",
+                "Lower Back"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Hold body straight in push-up position for core stability endurance."
+        },
+        {
+            "name": "Crunch",
+            "primary": "Abs",
+            "secondary": [
+                "Obliques"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Lift shoulders off floor with spine flexion to target abdominals."
+        },
+        {
+            "name": "Russian Twist",
+            "primary": "Obliques",
+            "secondary": [
+                "Abs"
+            ],
+            "equipment": "Medicine Ball",
+            "description": "Rotate torso side-to-side holding weight to hit obliques."
+        },
+        {
+            "name": "Side Plank",
+            "primary": "Obliques",
+            "secondary": [
+                "Abs",
+                "Lower Back"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Support body sideways on elbow to train lateral core."
+        },
+        {
+            "name": "Deadlift",
+            "primary": "Lower Back",
+            "secondary": [
+                "Glutes",
+                "Hamstrings",
+                "Forearms"
+            ],
+            "equipment": "Barbell",
+            "description": "Lift barbell from floor with hip hinge, total posterior chain builder."
+        },
+        {
+            "name": "Hyperextension",
+            "primary": "Lower Back",
+            "secondary": [
+                "Glutes",
+                "Hamstrings"
+            ],
+            "equipment": "Bench",
+            "description": "Extend torso upward from prone bench position to strengthen spinal erectors."
+        },
+        {
+            "name": "Glute Bridge",
+            "primary": "Glutes",
+            "secondary": [
+                "Hamstrings",
+                "Lower Back"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Lift hips upward while lying down to engage glutes and core."
+        },
+        {
+            "name": "Hip Thrust",
+            "primary": "Glutes",
+            "secondary": [
+                "Hamstrings",
+                "Lower Back"
+            ],
+            "equipment": "Barbell",
+            "description": "Rest barbell on hips, thrust upward for glute development."
+        },
+        {
+            "name": "Squat",
+            "primary": "Quads",
+            "secondary": [
+                "Glutes",
+                "Hamstrings",
+                "Calves"
+            ],
+            "equipment": "Barbell",
+            "description": "Lower hips and stand up with barbell, powerful full-leg builder."
+        },
+        {
+            "name": "Leg Press",
+            "primary": "Quads",
+            "secondary": [
+                "Glutes",
+                "Calves"
+            ],
+            "equipment": "Machine",
+            "description": "Push weight platform with legs to overload quads safely."
+        },
+        {
+            "name": "Lunge",
+            "primary": "Quads",
+            "secondary": [
+                "Glutes",
+                "Hamstrings"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Step forward and lower into split stance for unilateral leg training."
+        },
+        {
+            "name": "Leg Curl",
+            "primary": "Hamstrings",
+            "secondary": [
+                "Glutes",
+                "Calves"
+            ],
+            "equipment": "Machine",
+            "description": "Curl lower legs against resistance to isolate hamstrings."
+        },
+        {
+            "name": "Romanian Deadlift",
+            "primary": "Hamstrings",
+            "secondary": [
+                "Glutes",
+                "Lower Back"
+            ],
+            "equipment": "Barbell",
+            "description": "Hip hinge lowering bar to shin, stretches hamstrings under load."
+        },
+        {
+            "name": "Calf Raise",
+            "primary": "Calves",
+            "secondary": [
+                "Quads",
+                "Hamstrings"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Rise up on toes for calf muscle strengthening."
+        },
+        {
+            "name": "Seated Calf Raise",
+            "primary": "Calves",
+            "secondary": [
+                "Quads",
+                "Hamstrings"
+            ],
+            "equipment": "Machine",
+            "description": "Perform calf raise seated, emphasizing soleus muscle."
+        },
+        {
+            "name": "Forearm Curl",
+            "primary": "Forearms",
+            "secondary": [
+                "Biceps"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Flex wrists upward with dumbbell to build forearm strength."
+        },
+        {
+            "name": "Reverse Curl",
+            "primary": "Forearms",
+            "secondary": [
+                "Biceps"
+            ],
+            "equipment": "Barbell",
+            "description": "Curl barbell with pronated grip to work forearms and brachialis."
+        },
+        {
+            "name": "Pull-Over",
+            "primary": "Lats",
+            "secondary": [
+                "Pecs",
+                "Triceps"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Extend dumbbell overhead and back, stretching lats and chest."
+        },
+        {
+            "name": "Incline Bench Press",
+            "primary": "Pecs",
+            "secondary": [
+                "Shoulders",
+                "Triceps"
+            ],
+            "equipment": "Barbell",
+            "description": "Barbell press on incline bench to focus upper chest."
+        },
+        {
+            "name": "Cable Fly",
+            "primary": "Pecs",
+            "secondary": [
+                "Shoulders"
+            ],
+            "equipment": "Cable",
+            "description": "Bring cable handles together in hugging motion to isolate chest."
+        },
+        {
+            "name": "Arnold Press",
+            "primary": "Shoulders",
+            "secondary": [
+                "Triceps"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Rotate wrists during press to hit all heads of deltoids."
+        },
+        {
+            "name": "Front Raise",
+            "primary": "Shoulders",
+            "secondary": [
+                "Traps"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Lift dumbbells straight forward to shoulder height for front delts."
+        },
+        {
+            "name": "Concentration Curl",
+            "primary": "Biceps",
+            "secondary": [
+                "Forearms"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Seated curl with elbow on thigh, maximizing biceps peak."
+        },
+        {
+            "name": "Zottman Curl",
+            "primary": "Biceps",
+            "secondary": [
+                "Forearms"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Curl up supinated and lower pronated to work biceps and forearms."
+        },
+        {
+            "name": "Overhead Tricep Extension",
+            "primary": "Triceps",
+            "secondary": [
+                "Shoulders"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Lift dumbbell overhead and extend elbows to hit long head of triceps."
+        },
+        {
+            "name": "Dips",
+            "primary": "Triceps",
+            "secondary": [
+                "Shoulders",
+                "Pecs"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Lower and press body on bars for chest and triceps strength."
+        },
+        {
+            "name": "Hanging Leg Raise",
+            "primary": "Abs",
+            "secondary": [
+                "Hip Flexors"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Hang from bar and lift legs to work lower abs."
+        },
+        {
+            "name": "Sit-Up",
+            "primary": "Abs",
+            "secondary": [
+                "Obliques"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Raise torso upright from floor to strengthen abs and hip flexors."
+        },
+        {
+            "name": "Side Bend",
+            "primary": "Obliques",
+            "secondary": [
+                "Abs"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Hold dumbbell and bend sideways at waist to hit obliques."
+        },
+        {
+            "name": "Shrug",
+            "primary": "Traps",
+            "secondary": [
+                "Shoulders"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Elevate shoulders with dumbbells to isolate trapezius."
+        },
+        {
+            "name": "Face Pull",
+            "primary": "Traps",
+            "secondary": [
+                "Shoulders",
+                "Rear Delts"
+            ],
+            "equipment": "Cable",
+            "description": "Pull cable rope to face height, targeting rear delts and traps."
+        },
+        {
+            "name": "Lat Pulldown",
+            "primary": "Lats",
+            "secondary": [
+                "Biceps",
+                "Traps"
+            ],
+            "equipment": "Machine",
+            "description": "Pull bar down to chest for lat width development."
+        },
+        {
+            "name": "Good Morning",
+            "primary": "Lower Back",
+            "secondary": [
+                "Hamstrings",
+                "Glutes"
+            ],
+            "equipment": "Barbell",
+            "description": "Hip hinge with bar on back for posterior chain strength."
+        },
+        {
+            "name": "Step-Up",
+            "primary": "Quads",
+            "secondary": [
+                "Glutes",
+                "Hamstrings"
+            ],
+            "equipment": "Bench",
+            "description": "Step onto bench with weight or bodyweight for unilateral leg power."
+        },
+        {
+            "name": "Split Squat",
+            "primary": "Quads",
+            "secondary": [
+                "Glutes",
+                "Hamstrings"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Lunge variation with rear foot elevated for deep leg activation."
+        },
+        {
+            "name": "Cable Kickback",
+            "primary": "Glutes",
+            "secondary": [
+                "Hamstrings"
+            ],
+            "equipment": "Cable",
+            "description": "Extend leg backward using cable strap to isolate glutes."
+        },
+        {
+            "name": "Seated Leg Curl",
+            "primary": "Hamstrings",
+            "secondary": [
+                "Glutes"
+            ],
+            "equipment": "Machine",
+            "description": "Curl legs under resistance in seated position to hit hamstrings fully."
+        },
+        {
+            "name": "Standing Calf Raise",
+            "primary": "Calves",
+            "secondary": [
+                "Quads"
+            ],
+            "equipment": "Machine",
+            "description": "Raise heels while standing under load for gastrocnemius focus."
+        },
+        {
+            "name": "Wrist Curl",
+            "primary": "Forearms",
+            "secondary": [
+                "Biceps"
+            ],
+            "equipment": "Barbell",
+            "description": "Curl wrists upward with barbell to isolate forearms."
+        },
+        {
+            "name": "Reverse Wrist Curl",
+            "primary": "Forearms",
+            "secondary": [
+                "Triceps"
+            ],
+            "equipment": "Barbell",
+            "description": "Extend wrists upward with pronated grip to strengthen extensors."
+        },
+        {
+            "name": "Chest Dip",
+            "primary": "Pecs",
+            "secondary": [
+                "Triceps",
+                "Shoulders"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Dip torso forward on bars to emphasize lower chest and triceps."
+        },
+        {
+            "name": "Incline Dumbbell Fly",
+            "primary": "Pecs",
+            "secondary": [
+                "Shoulders"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Open and close arms on incline bench to stretch and work upper chest."
+        },
+        {
+            "name": "Kettlebell Swing",
+            "primary": "Glutes",
+            "secondary": [
+                "Hamstrings",
+                "Lower Back"
+            ],
+            "equipment": "Kettlebell",
+            "description": "Swing kettlebell from between legs to eye level using hip drive."
+        },
+        {
+            "name": "Medicine Ball Slam",
+            "primary": "Abs",
+            "secondary": [
+                "Shoulders",
+                "Arms"
+            ],
+            "equipment": "Medicine Ball",
+            "description": "Raise and slam medicine ball to floor explosively, working full body."
+        },
+        {
+            "name": "Farmer's Walk",
+            "primary": "Forearms",
+            "secondary": [
+                "Shoulders",
+                "Traps"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Carry heavy weights in each hand, walking distance to build grip and traps."
+        },
+        {
+            "name": "Burpee",
+            "primary": "Full Body",
+            "secondary": [
+                "Chest",
+                "Legs",
+                "Arms"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Combination of push-up, squat, and jump for total-body conditioning."
+        },
+        {
+            "name": "Mountain Climber",
+            "primary": "Abs",
+            "secondary": [
+                "Legs",
+                "Shoulders"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Drive knees toward chest in plank position rapidly to build core and cardio."
+        },
+        {
+            "name": "Jump Squat",
+            "primary": "Quads",
+            "secondary": [
+                "Glutes",
+                "Hamstrings",
+                "Calves"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Explosive squat jump to improve power and lower-body strength."
+        },
+        {
+            "name": "Side Lunge",
+            "primary": "Quads",
+            "secondary": [
+                "Glutes",
+                "Hamstrings"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Step to side and bend knee, stretching inner thighs while working quads."
+        },
+        {
+            "name": "Dumbbell Deadlift",
+            "primary": "Hamstrings",
+            "secondary": [
+                "Glutes",
+                "Lower Back"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Deadlift variation using dumbbells for hamstring and glute engagement."
+        },
+        {
+            "name": "Incline Push-Up",
+            "primary": "Pecs",
+            "secondary": [
+                "Triceps",
+                "Shoulders"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Push-up with hands elevated to target lower chest."
+        },
+        {
+            "name": "Decline Push-Up",
+            "primary": "Pecs",
+            "secondary": [
+                "Triceps",
+                "Shoulders"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Push-up with feet elevated to target upper chest."
+        },
+        {
+            "name": "Reverse Fly",
+            "primary": "Rear Delts",
+            "secondary": [
+                "Traps",
+                "Shoulders"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Open arms sideways while bent over to target rear delts."
+        },
+        {
+            "name": "Chest Press Machine",
+            "primary": "Pecs",
+            "secondary": [
+                "Triceps",
+                "Shoulders"
+            ],
+            "equipment": "Machine",
+            "description": "Push handles forward to strengthen chest safely on machine."
+        },
+        {
+            "name": "Seated Row",
+            "primary": "Lats",
+            "secondary": [
+                "Biceps",
+                "Rear Delts"
+            ],
+            "equipment": "Machine",
+            "description": "Pull handles towards torso to develop back and arms."
+        },
+        {
+            "name": "T-Bar Row",
+            "primary": "Lats",
+            "secondary": [
+                "Biceps",
+                "Rear Delts"
+            ],
+            "equipment": "Barbell",
+            "description": "Row barbell with neutral grip to target mid-back thickness."
+        },
+        {
+            "name": "Push-Up",
+            "primary": "Pecs",
+            "secondary": [
+                "Triceps",
+                "Shoulders"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Standard push-up to strengthen chest, triceps, and shoulders."
+        },
+        {
+            "name": "Barbell Row",
+            "primary": "Lats",
+            "secondary": [
+                "Biceps",
+                "Rear Delts"
+            ],
+            "equipment": "Barbell",
+            "description": "Row barbell to waist with bent-over stance to build back thickness."
+        },
+        {
+            "name": "Dumbbell Curl",
+            "primary": "Biceps",
+            "secondary": [
+                "Forearms"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Curl dumbbells to isolate biceps while engaging forearms."
+        },
+        {
+            "name": "Pistol Squat",
+            "primary": "Quads",
+            "secondary": [
+                "Glutes",
+                "Hamstrings"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Single-leg squat focusing on balance and unilateral strength."
+        },
+        {
+            "name": "Single-Leg Deadlift",
+            "primary": "Hamstrings",
+            "secondary": [
+                "Glutes",
+                "Lower Back"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Single-leg hip hinge for hamstring and glute engagement."
+        },
+        {
+            "name": "Cable Lateral Raise",
+            "primary": "Shoulders",
+            "secondary": [
+                "Traps"
+            ],
+            "equipment": "Cable",
+            "description": "Raise cable laterally to isolate side delts."
+        },
+        {
+            "name": "Incline Dumbbell Curl",
+            "primary": "Biceps",
+            "secondary": [
+                "Forearms"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Curl dumbbells on incline bench to target long head of biceps."
+        },
+        {
+            "name": "Skater Squat",
+            "primary": "Quads",
+            "secondary": [
+                "Glutes",
+                "Hamstrings"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Single-leg squat variation with rear leg extended backward."
+        },
+        {
+            "name": "TRX Row",
+            "primary": "Lats",
+            "secondary": [
+                "Biceps",
+                "Rear Delts"
+            ],
+            "equipment": "TRX",
+            "description": "Bodyweight row using suspension straps."
+        },
+        {
+            "name": "Standing Overhead Press",
+            "primary": "Shoulders",
+            "secondary": [
+                "Triceps",
+                "Pecs"
+            ],
+            "equipment": "Barbell",
+            "description": "Press barbell overhead to build deltoid and tricep strength."
+        },
+        {
+            "name": "Dumbbell Front Raise",
+            "primary": "Shoulders",
+            "secondary": [
+                "Traps"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Lift dumbbells straight forward to isolate front delts."
+        },
+        {
+            "name": "Close-Grip Bench Press",
+            "primary": "Triceps",
+            "secondary": [
+                "Pecs",
+                "Shoulders"
+            ],
+            "equipment": "Barbell",
+            "description": "Press barbell with close grip to target triceps and inner chest."
+        },
+        {
+            "name": "Incline Cable Fly",
+            "primary": "Pecs",
+            "secondary": [
+                "Shoulders"
+            ],
+            "equipment": "Cable",
+            "description": "Perform fly movement on incline to target upper chest."
+        },
+        {
+            "name": "Decline Bench Press",
+            "primary": "Pecs",
+            "secondary": [
+                "Triceps",
+                "Shoulders"
+            ],
+            "equipment": "Barbell",
+            "description": "Press barbell on decline bench to emphasize lower chest."
+        },
+        {
+            "name": "Dumbbell Pullover",
+            "primary": "Pecs",
+            "secondary": [
+                "Lats",
+                "Triceps"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Pull dumbbell over chest to work lats and chest together."
+        },
+        {
+            "name": "Cable Tricep Kickback",
+            "primary": "Triceps",
+            "secondary": [
+                "Shoulders"
+            ],
+            "equipment": "Cable",
+            "description": "Extend arm backward with cable to isolate triceps."
+        },
+        {
+            "name": "Seated Dumbbell Press",
+            "primary": "Shoulders",
+            "secondary": [
+                "Triceps",
+                "Pecs"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Seated press to target delts while reducing lower back strain."
+        },
+        {
+            "name": "EZ Bar Preacher Curl",
+            "primary": "Biceps",
+            "secondary": [
+                "Forearms"
+            ],
+            "equipment": "Barbell",
+            "description": "Curl on preacher bench to isolate biceps fully."
+        },
+        {
+            "name": "Standing Calf Raise with Dumbbell",
+            "primary": "Calves",
+            "secondary": [
+                "Quads"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Hold dumbbells and rise on toes to strengthen calves."
+        },
+        {
+            "name": "Lateral Lunge",
+            "primary": "Quads",
+            "secondary": [
+                "Glutes",
+                "Hamstrings"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Step sideways and bend knee to target inner thighs and quads."
+        },
+        {
+            "name": "Reverse Lunge",
+            "primary": "Quads",
+            "secondary": [
+                "Glutes",
+                "Hamstrings"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Step back into lunge to reduce knee stress and work glutes."
+        },
+        {
+            "name": "Sumo Deadlift",
+            "primary": "Hamstrings",
+            "secondary": [
+                "Glutes",
+                "Lower Back"
+            ],
+            "equipment": "Barbell",
+            "description": "Wide-stance deadlift emphasizing hamstrings and glutes."
+        },
+        {
+            "name": "Overhead Dumbbell Extension",
+            "primary": "Triceps",
+            "secondary": [
+                "Shoulders"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Extend dumbbell overhead to hit long head of triceps."
+        },
+        {
+            "name": "Standing Cable Chest Press",
+            "primary": "Pecs",
+            "secondary": [
+                "Triceps",
+                "Shoulders"
+            ],
+            "equipment": "Cable",
+            "description": "Push cables forward while standing to engage chest and arms."
+        },
+        {
+            "name": "Spider Curl",
+            "primary": "Biceps",
+            "secondary": [
+                "Forearms"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Curl dumbbells while chest is against incline bench to isolate biceps."
+        },
+        {
+            "name": "Incline Bench Row",
+            "primary": "Lats",
+            "secondary": [
+                "Biceps",
+                "Rear Delts"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Row dumbbells on incline bench to target upper back."
+        },
+        {
+            "name": "Kettlebell Goblet Squat",
+            "primary": "Quads",
+            "secondary": [
+                "Glutes",
+                "Hamstrings"
+            ],
+            "equipment": "Kettlebell",
+            "description": "Hold kettlebell at chest and squat to target legs and glutes."
+        },
+        {
+            "name": "Single-Arm Dumbbell Row",
+            "primary": "Lats",
+            "secondary": [
+                "Biceps",
+                "Rear Delts"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Row dumbbell with one arm at a time to isolate each side."
+        },
+        {
+            "name": "Dumbbell Shrug",
+            "primary": "Traps",
+            "secondary": [
+                "Shoulders"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Lift shoulders while holding dumbbells to strengthen traps."
+        },
+        {
+            "name": "Cable Upright Row",
+            "primary": "Traps",
+            "secondary": [
+                "Shoulders"
+            ],
+            "equipment": "Cable",
+            "description": "Pull cable to chin to engage traps and side delts."
+        },
+        {
+            "name": "Romanian Deadlift with Dumbbells",
+            "primary": "Hamstrings",
+            "secondary": [
+                "Glutes",
+                "Lower Back"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Hip hinge lowering dumbbells to shin for hamstring and glute development."
+        },
+        {
+            "name": "Weighted Step-Up",
+            "primary": "Quads",
+            "secondary": [
+                "Glutes",
+                "Hamstrings"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Step onto elevated surface holding weights to build legs."
+        },
+        {
+            "name": "Cable Lateral Lunge",
+            "primary": "Quads",
+            "secondary": [
+                "Glutes",
+                "Hamstrings"
+            ],
+            "equipment": "Cable",
+            "description": "Perform side lunge with cable resistance for leg strength."
+        },
+        {
+            "name": "Overhead Barbell Triceps Extension",
+            "primary": "Triceps",
+            "secondary": [
+                "Shoulders"
+            ],
+            "equipment": "Barbell",
+            "description": "Barbell extension overhead for triceps development."
+        },
+        {
+            "name": "Incline Push-Up with Feet Elevated",
+            "primary": "Pecs",
+            "secondary": [
+                "Triceps",
+                "Shoulders"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Push-up variation targeting upper chest."
+        },
+        {
+            "name": "Decline Push-Up with Hands Elevated",
+            "primary": "Pecs",
+            "secondary": [
+                "Triceps",
+                "Shoulders"
+            ],
+            "equipment": "Bodyweight",
+            "description": "Push-up variation targeting lower chest."
+        },
+        {
+            "name": "Dumbbell Hammer Curl to Press",
+            "primary": "Biceps",
+            "secondary": [
+                "Shoulders",
+                "Forearms"
+            ],
+            "equipment": "Dumbbell",
+            "description": "Curl dumbbells to shoulder and press overhead."
+        },
+        {
+            "name": "Cable Rear Delt Fly",
+            "primary": "Rear Delts",
+            "secondary": [
+                "Traps",
+                "Shoulders"
+            ],
+            "equipment": "Cable",
+            "description": "Pull cables apart while bent forward to hit rear delts."
+        }
+    ]
+}
